@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-origin: padding-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    display: flex;
+    flex-direction: column;
+     
+    
+}
+#box {
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    background-image:  url(https://i.pinimg.com/1200x/70/f0/6f/70f06f717fabdb11247ceebdcd0770b1.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+} 
+#nav{
+    height: 5%;
+    width: 100%;
+    background-color:#7C5F45;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+#nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    margin: 10px 20px;
+    margin-top: 10px;
+    background-color:transparent;
+    margin-right: 20px;
+}
+  
+     
+    
+#box1 >h1{
+    display: inline-block;
+    margin: 10px 0;
+    margin-top: 20px;
+    gap: 30px;
+    font-size:30px;
+      
+}
+#box1 a{ 
+    margin: 10px 0;
+    font-size: 20px;
+    color: rgb(3, 3, 3);
+display:inline-block;
+ gap: 50px;
+    text-decoration: none;
+    background-color: transparent;
+    margin-right: 10px;
+    
+}
+#box1 {
+    height: 10%;
+    width: 100%;
+    color: black;
+    text-decoration: none;
+    background-color: #98BAC2;
+    gap: 30px;
+}
+.price{
+    color: black!important;
+     font-size: 20px;
+     padding: 10px 20px;
+ 
+}
+#box2{
+    margin-top: auto;
+    height: 85%;
+    width: 100%;
+    background-color: transparent;
+     
+}
+#box2 button{
+    margin-top:30%;
+ padding: 20px 40px;
+    font-size: 20px;
+    background-color: #7470ae;
+    border-radius: 15%;
+    border: 2px solid black;
+    cursor: pointer;
+    align-items: center;
+     color: white;
+
+}
+#box2 h1{
+    color: black;
+    font-size: 30px;
+    font-weight: 500px;
+    margin-bottom: 20px;
+
+}
+.hero-section {
+        text-align: center;
+        padding: 50px;
+    }
+    .main-title {
+        font-size: 50px;
+        font-weight: 400px;
+        color: rgb(197, 174, 117);
+        margin-bottom: 20px;
+    }
+    .buy-btn {
+        padding: 15px 30px;
+        font-size: 18px;
+        background-color: #413D3C;
+        color: white;
+        border: black solid 2px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
